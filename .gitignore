@@ -1,0 +1,37 @@
+# Archivos compilados
+practica
+practica.exe
+*.o
+*.obj
+*.exe
+
+# Carpeta de compilación
+build/
+
+# Archivos generados por el programa
+data/datos.txt
+data/a.txt
+data/b.txt
+data/merge_stream.txt
+data/archivo_a.txt
+data/archivo_b.txt
+data/merge.txt
+data/progreso.txt
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de texto auxiliares (no necesarios para compilar)
+guia_completa.txt
+programa_prog1.txt
+
+# PDFs de documentación (opcionales, pesan mucho)
+docs/*.pdf
